@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Real talk: you jackin' into a perfect fake world forever, OR you stayin' here with all the real-world mess?",
+    "choices": ["Plug Me In", "Keep It Real"]
+  },
+  {
+    "text": "You findin' out the exact date you peace out, OR the exact way it happens?",
+    "choices": ["The Date", "The Way"]
+  },
+  {
+    "text": "You gettin' unlimited racks OR unlimited time to chill?",
+    "choices": ["Gimme the Racks", "Gimme the Time"]
+  },
+  {
+    "text": "You choppin' it up with squirrels, OR you fluent in every language on earth?",
+    "choices": ["Talk to Animals", "Speak All Languages"]
+  },
+  {
+    "text": "Your whole past gets wiped, OR you can't save any new memories from this point on?",
+    "choices": ["Wipe the Past", "No New Saves"]
+  },
+  {
+    "text": "Everyone loves you but thinks you're a clown, OR everyone respects you but no one vibes with you?",
+    "choices": ["Be Loved", "Be Respected"]
+  },
+  {
+    "text": "You live a short, legendary life full of highlights, OR a long, chill life with no drama?",
+    "choices": ["Legendary & Short", "Chill & Long"]
+  },
+  {
+    "text": "You can hear what everyone's *really* thinking, OR you can make them think what you want?",
+    "choices": ["Read Minds", "Control Minds"]
+  },
+  {
+    "text": "You press a button and no one's hungry again, OR you press it and all wars stop forever?",
+    "choices": ["End Hunger", "End Wars"]
+  },
+  {
+    "text": "You get a pause button for life, OR a 10-second rewind button?",
+    "choices": ["Pause Button", "Rewind Button"]
+  },
+  {
+    "text": "You can fly wherever you want, OR you can go fully invisible on command?",
+    "choices": ["Fly", "Go Invisible"]
+  },
+  {
+    "text": "You gettin' super speed to outrun anything, OR super strength to lift anything?",
+    "choices": ["Super Speed", "Super Strength"]
+  },
+  {
+    "text": "You snap your fingers and end all poverty, OR you snap and create world peace?",
+    "choices": ["End Poverty", "World Peace"]
+  },
+  {
+    "text": "You becoming a famous movie star, OR a Nobel Prize-winning scientist?",
+    "choices": ["Movie Star", "Scientist"]
+  },
+  {
+    "text": "You gotta live in a world with no music, movies, or art, OR a world with no tech, medicine, or science?",
+    "choices": ["No Art", "No Science"]
+  },
+  {
+    "text": "You can go back and change ONE major L you took, OR you can see ONE major W in your future?",
+    "choices": ["Change the Past", "See the Future"]
+  },
+  {
+    "text": "You get the power to teleport anywhere instantly, OR the power to time travel?",
+    "choices": ["Teleport", "Time Travel"]
+  },
+  {
+    "text": "You get a built-in lie detector for everyone, OR you can lie about anything and no one ever finds out?",
+    "choices": ["Lie Detector", "Master Liar"]
+  },
+  {
+    "text": "You live one single life for 1000 years, OR you get to live 10 different 100-year lives?",
+    "choices": ["One 1000-Year Life", "Ten 100-Year Lives"]
+  },
+  {
+    "text": "You get a 'Quicksave' before every big life choice, OR a 'Fast-Forward' button for meetings and traffic?",
+    "choices": ["Quicksave Life", "Fast-Forward Life"]
+  }
+]

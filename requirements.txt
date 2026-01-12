@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlmodel
+passlib[argon2]
+python-jose[cryptography]
+pydantic
+argon2-cffi
+shortuuid
+python-dotenv
+stripe
